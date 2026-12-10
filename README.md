@@ -1,6 +1,6 @@
 import re
 import argparse
-from pathlib import Pat
+from pathlib import Path
 
 
 def create_slug(text):
